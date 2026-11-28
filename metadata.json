@@ -1,0 +1,5 @@
+{
+  "name": "AI Personal Tutor",
+  "description": "An AI tutor that provides personalized learning plans, answers questions, and generates practice exercises based on student performance.",
+  "requestFramePermissions": []
+}
